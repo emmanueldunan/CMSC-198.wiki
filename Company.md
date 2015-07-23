@@ -1,5 +1,3 @@
-# Company
-
 Thinc Office Corp is a start up company based in Makati City founded in 2012. 
 <br/>
 <br/>
