@@ -1,4 +1,3 @@
-# About Me
 I'm Emmanuel Dunan an incoming 4th year BS Computer Science student.
 <br />
 <br />
