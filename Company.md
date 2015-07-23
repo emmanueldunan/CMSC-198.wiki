@@ -9,5 +9,5 @@ They operate MyLegalWhiz, an online legal resource. The application offers detai
 <br/>
 **References**
 <br/>
-* [ThincOfficeCorp: Bloomberg Company Overview](http://www.bloomberg.com/research/stocks/private/snapshot.asp?privcapId=241598835)
+* [ThincOfficeCorp Company Overview](http://www.bloomberg.com/research/stocks/private/snapshot.asp?privcapId=241598835)
 * [MyLegalWhiz Website](https://www.mylegalwhiz.com/)
