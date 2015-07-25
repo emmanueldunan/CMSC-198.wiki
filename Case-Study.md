@@ -1,0 +1,7 @@
+Thinc Office Corp is known for their apps that are useful in the field of legal information. One of its products is called MyLegalWhiz which serves as a legal information resource and provides legal research assistance. In our time of internship, additional features for MyLegalWhiz needs to be implemented for a better user experience and to address some user requests.
+
+In our internship, we were divided into two groups and done two modules. For our team we were asked to implement an add link functionality for the library page, and add user group statistics log with visual representations for the admin level. These tasks took us two weeks to complete and present to the company's co-founders.
+
+For the add link functionality, we had a major delay in the first few days of the development. It is because of the dynamic webpage features of the site which we don't have any experience implementing yet. Another problem that we encountered is the code tracing part. The majority of files we needed to edit is already large, not well-documented, and kind of confusing because some views only rely on a single js file making code tracing a tedious.
+
+For the user group logs functionality, the main problem that we encountered is using technologies that are new to us, namely mongodb and chartjs. 
