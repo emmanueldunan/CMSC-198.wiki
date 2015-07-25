@@ -59,7 +59,7 @@ I also worked on notifications if there are no available data within the given r
 We presented our modules to the co-founders of the company and gave us some suggestions and requested some changes.
 
 ### Week 4 (July 13-16)
-- I removed the site preview for the links in the library, instead it will immediately open in a new tab when clicked. I also did some changes in the color scheme for the first module.
+- I removed the site preview for the links in the library because of a co-founder's request and replaced it with immediately open the link in a new tab when clicked. I was quite disappointed because I did some work in making the site preview and quite satisfied with what I did. I also did some changes in the color scheme for the first module.
 <br/>
 <br/>
 I updated the categories chart so it will display all the actions in a particular site category (e.g, category: cases, actions:download_to_pdf, view, search, save_to_library) and also did some bug fixes.
