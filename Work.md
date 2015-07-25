@@ -70,8 +70,8 @@ We started working on monitoring rankings made by the group (e.g. most viewed ca
 <br/>
 I did some improvements in the UI by separating the pie charts, line graph, and rankings by tabs for the page to look more organized. Tooltips for the pie charts and minor UI improvements are also made.
 
-### Week 5 (July 20 onwards )
+### Week 5 (July 20-24 )
 - We already presented the modules, one of our supervisor started integrating them to the master branch and we also had an introduction to Ruby on Rails. We we're given an individual exercise using rails to develop a twitter-like app.
 <br/>
 <br/>
-We spent a day just studying Ruby on Rails before we started creating the project. After implementing the  sign up, authentication and session handling, I had troubles with ajax in rails.
+We spent a day just studying Ruby on Rails before we started creating the project. After implementing the  sign up, authentication and session handling, We had troubles with ajax in rails so our supervisors lend us a hand.
